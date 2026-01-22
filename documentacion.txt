@@ -1,0 +1,40 @@
+AUTENTICACION
+url: http://localhost:5000/api/auth/login
+
+Datos JSON:
+{
+    "username": "svej",
+    "password": "svej"
+}
+
+REQUIERE ENVIAR EL TOKEN EN EL HEADERS DE LAS PETICIONES
+Clave: Authorization
+Valor: Bearer token 
+
+METODO GET (MULTLIPLES REGISTROS)
+url: http://localhost:5000/api/habitaciones?page=1&cadena= valor
+
+METODO GET (REGISTRO ÚNICO)
+url: http://localhost:5000/api/habitaciones/ID
+
+METODO POST 
+url: http://localhost:5000/api/habitaciones
+Datos JSON
+{
+   "numero_hab":"",
+   "tipo_hab": "",
+   "estado_hab": ""
+}
+
+METODO PUT 
+url: http://localhost:5000/api/habitaciones/ID
+
+Datos JSON
+{
+   "numero_hab":"",
+   "tipo_hab": "",
+   "estado_hab": ""
+}
+
+METODO DELETE
+url : http://localhost:5000/api/habitaciones/ID
